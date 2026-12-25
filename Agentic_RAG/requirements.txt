@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain-core
+langchain-groq
+langchain-pinecone
+langchain-huggingface
+langchain-text-splitters
+pinecone
+sentence-transformers
+beautifulsoup4
+python-dotenv
